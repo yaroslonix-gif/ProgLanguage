@@ -277,7 +277,7 @@ Node* ParseIf(Parser* ps) {
 
     Node* if_node = MakeIfNode(cond, then_b);
     if (else_b != NULL) {
-        if (if_node->right != NULL && if_node->right->next != TYPE_BLOCK)
+        if (if_node->right != NULL && if_node->right->type != TYPE_BLOCK)
             if_node->right = MakeBlockNode(if_node->right);
         if (if_node->right != NULL) {
             if_node->right->next = else_b;
