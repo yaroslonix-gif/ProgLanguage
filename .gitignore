@@ -1,0 +1,14 @@
+build/
+
+*.exe
+
+.vscode/
+
+bin/
+code/
+dump/
+logg.htm
+savefile.txt
+treesave.txt
+*.dot
+*.png

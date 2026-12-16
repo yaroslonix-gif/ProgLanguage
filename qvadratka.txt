@@ -1,0 +1,39 @@
+func main() {
+    int a, b, c;
+    input a;
+    input b;
+    input c;
+    solve_qvadratka(a, b, c);
+}
+
+func solve_qvadratka(a, b, c) {
+    if (a == 0) { @ линейное @
+        if (b == 0) { @ константа @
+            if (c == 0) {
+                print(8);
+                return;
+            }
+            print(0);
+            return;
+        }
+        print(1);
+        print(-c / b);
+        return;
+    }
+    
+    int dt = b * b - 4 * a * c;
+    if (dt < 0) {
+        print(0);
+        return;
+    }
+
+    if (dt == 0) {
+        print(1);
+        print(-b / (2 * a));
+        return;
+    }
+
+    print(2);
+    print((-b + sqrt(dt)) / (2 * a));
+    print((-b - sqrt(dt)) / (2 * a));
+}
